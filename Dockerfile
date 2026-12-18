@@ -1,4 +1,4 @@
-FROM ruby:alpine@sha256:1ca7cb33e970630d571e0da6140e0bc925faec8f1f8f51f9f2cdf5e5f5eed7c9
+FROM ruby:alpine@sha256:579f688444f89d9cbe8614d14b07d30fa08b442a80558fe17d1a9e350966b525
 
 RUN apk add git curl jq bash
 
